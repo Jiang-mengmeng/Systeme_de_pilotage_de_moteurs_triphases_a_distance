@@ -1,0 +1,27 @@
+# Ignore everything by default
+/*
+
+# Allow .gitignore, README.md and the demo video
+!.gitignore
+!README.md
+!demo.mp4
+
+# Allow Projet_freq_32_bit root structure
+!Projet_freq_32_bit/
+Projet_freq_32_bit/*
+
+# Allow Keil project file (necessary to open the project)
+!Projet_freq_32_bit/driver_moteur.uvprojx
+
+# Allow RTE configurations (necessary for compilation on another PC)
+!Projet_freq_32_bit/RTE/
+!Projet_freq_32_bit/RTE/**
+
+# Allow src folder structure
+!Projet_freq_32_bit/src/
+Projet_freq_32_bit/src/*
+
+# Allow strictly the necessary source file and the sin table header
+!Projet_freq_32_bit/src/pilotage_moteur.c
+!Projet_freq_32_bit/src/tab_sin.h
+!Projet_freq_32_bit/tab_sin.h
